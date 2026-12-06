@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When Is a Checkpoint Worth Buying?</title>
+  <meta name="description" content="A checkpoint is often described as a time interval: save every several steps and replay the rest after a failure. That description hides a decision made at a particular moment. After an advance succeeds, the controller knows its remaining budget, its unsaved progress, and its last durable state. It can pay to save now or risk another advance. This article formulates that decision for a reversible finite chain with immediate failure detection, independent step outcomes, reliable writes, and an integer budget. An exact four-step constructed case demonstrates a conditional advantage: the adaptive policy completes with probability 891/3125, whereas the best mandatory precommitted save-position policy completes with 729/3125. Four precommitted policies tie; the difference comes from saving after three immediate successes while declining the same write after slower histories. Independent rational dynamic programming and event-tree enumeration agree. The result is a model counterexample, not measured agent performance or a claim to invent adaptive checkpointing. The article specifies the durability, observability, and cost contract under which its rollback edges are meaningful, then proposes a prospective test that could reject its operational usefulness. It locates the case among established checkpoint scheduling work and distinguishes reversible task state from uncertain external effects.">
+  <link rel="canonical" href="https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/62-when-is-a-checkpoint-worth-buying/">
+  <link rel="stylesheet" href="../../styles.css">
+<meta name="citation_title" content="When Is a Checkpoint Worth Buying?">
+  <meta name="citation_author" content="Arnav Gupta">
+  <meta name="citation_publication_date" content="2026/10/31">
+  <meta name="citation_online_date" content="2026/12/05">
+  <meta name="citation_pdf_url" content="https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/62-when-is-a-checkpoint-worth-buying/When_Is_a_Checkpoint_Worth_Buying.pdf">
+  <meta name="citation_fulltext_world_readable" content="true">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "When Is a Checkpoint Worth Buying?", "author": {"@type": "Person", "name": "Arnav Gupta"}, "description": "A checkpoint is often described as a time interval: save every several steps and replay the rest after a failure. That description hides a decision made at a particular moment. After an advance succeeds, the controller knows its remaining budget, its unsaved progress, and its last durable state. It can pay to save now or risk another advance. This article formulates that decision for a reversible finite chain with immediate failure detection, independent step outcomes, reliable writes, and an integer budget. An exact four-step constructed case demonstrates a conditional advantage: the adaptive policy completes with probability 891/3125, whereas the best mandatory precommitted save-position policy completes with 729/3125. Four precommitted policies tie; the difference comes from saving after three immediate successes while declining the same write after slower histories. Independent rational dynamic programming and event-tree enumeration agree. The result is a model counterexample, not measured agent performance or a claim to invent adaptive checkpointing. The article specifies the durability, observability, and cost contract under which its rollback edges are meaningful, then proposes a prospective test that could reject its operational usefulness. It locates the case among established checkpoint scheduling work and distinguishes reversible task state from uncertain external effects.", "datePublished": "2026-10-31", "url": "https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/62-when-is-a-checkpoint-worth-buying/", "isAccessibleForFree": true, "sameAs": "https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/manuscripts/62-when-is-a-checkpoint-worth-buying/", "encoding": {"@type": "MediaObject", "contentUrl": "https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/62-when-is-a-checkpoint-worth-buying/When_Is_a_Checkpoint_Worth_Buying.pdf", "encodingFormat": "application/pdf"}}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell masthead">
+      <a class="brand" href="../../">Arnav Gupta Research Archive</a>
+      <nav aria-label="About the author"><a href="https://scholar.google.com/citations?user=83HiYb8AAAAJ&hl=en">Google Scholar profile</a></nav>
+    </div>
+  </header>
+  <main id="main" class="shell manuscript">
+    <article>
+      <h1>When Is a Checkpoint Worth Buying?</h1>
+      <p class="byline">Arnav Gupta</p>
+      <p class="status">Unreviewed manuscript <span aria-hidden="true">·</span> First posted <time datetime="2026-10-31">October 31, 2026</time></p>
+      <section aria-labelledby="abstract"><h2 id="abstract">Abstract</h2><p class="abstract">A checkpoint is often described as a time interval: save every several steps and replay the rest after a failure. That description hides a decision made at a particular moment. After an advance succeeds, the controller knows its remaining budget, its unsaved progress, and its last durable state. It can pay to save now or risk another advance. This article formulates that decision for a reversible finite chain with immediate failure detection, independent step outcomes, reliable writes, and an integer budget. An exact four-step constructed case demonstrates a conditional advantage: the adaptive policy completes with probability 891/3125, whereas the best mandatory precommitted save-position policy completes with 729/3125. Four precommitted policies tie; the difference comes from saving after three immediate successes while declining the same write after slower histories. Independent rational dynamic programming and event-tree enumeration agree. The result is a model counterexample, not measured agent performance or a claim to invent adaptive checkpointing. The article specifies the durability, observability, and cost contract under which its rollback edges are meaningful, then proposes a prospective test that could reject its operational usefulness. It locates the case among established checkpoint scheduling work and distinguishes reversible task state from uncertain external effects.</p></section>
+      <div class="actions"><a class="primary" href="When_Is_a_Checkpoint_Worth_Buying.pdf">Read PDF</a><a href="https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/manuscripts/62-when-is-a-checkpoint-worth-buying/">Original manuscript page</a></div>
+
+      <section aria-labelledby="cite"><h2 id="cite">Cite this manuscript</h2><p>Gupta, A. (2026). <cite>When Is a Checkpoint Worth Buying?</cite>. [Unreviewed manuscript]. <a href="https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/manuscripts/62-when-is-a-checkpoint-worth-buying/">Original public copy</a>.</p></section>
+    </article>
+  </main>
+  <footer class="site-footer shell"><a href="https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/">Original research site</a><span>Archive opened December 5, 2026</span></footer>
+</body>
+</html>

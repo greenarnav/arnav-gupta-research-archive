@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Separating Map Corrections from Object Motion in Robot Scene Memory</title>
+  <meta name="description" content="A remembered object can appear to move when a robot corrects its map frame, even though the object has not moved in the world. The opposite error is equally serious: a true relocation may be masked by a simultaneous map update. This article defines a decision-level test for distinguishing these cases. It treats a rigid map re-expression and a physical object move as separate interventions, combines them in a two-by-two constructed quartet, and specifies the outputs that should remain invariant or transform consistently. A change label should not flip under a pure coordinate re-expression; a target pose should transform with its frame; a registered physical move should change the event and the eligibility of an old target. The numerical quartet is exact arithmetic, not a robot experiment. The proposed evaluation records transform version, object association, observation opportunity, and uncertainty, then compares raw-coordinate differencing with strong aligned memory and state-estimation systems. Close work already addresses multi-session alignment, long-term change, and evidence from missed observations. The contribution is a falsifiable protocol for **decision consistency under map correction**, with explicit abstention when its assumptions fail. No effect on robot behavior or safety is measured here.">
+  <link rel="canonical" href="https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/49-separating-map-corrections-from-object-motion-in-robot-scene-mem/">
+  <link rel="stylesheet" href="../../styles.css">
+<meta name="citation_title" content="Separating Map Corrections from Object Motion in Robot Scene Memory">
+  <meta name="citation_author" content="Arnav Gupta">
+  <meta name="citation_publication_date" content="2026/10/31">
+  <meta name="citation_online_date" content="2026/12/05">
+  <meta name="citation_pdf_url" content="https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/49-separating-map-corrections-from-object-motion-in-robot-scene-mem/Separating_Map_Corrections_from_Object_Motion.pdf">
+  <meta name="citation_fulltext_world_readable" content="true">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Separating Map Corrections from Object Motion in Robot Scene Memory", "author": {"@type": "Person", "name": "Arnav Gupta"}, "description": "A remembered object can appear to move when a robot corrects its map frame, even though the object has not moved in the world. The opposite error is equally serious: a true relocation may be masked by a simultaneous map update. This article defines a decision-level test for distinguishing these cases. It treats a rigid map re-expression and a physical object move as separate interventions, combines them in a two-by-two constructed quartet, and specifies the outputs that should remain invariant or transform consistently. A change label should not flip under a pure coordinate re-expression; a target pose should transform with its frame; a registered physical move should change the event and the eligibility of an old target. The numerical quartet is exact arithmetic, not a robot experiment. The proposed evaluation records transform version, object association, observation opportunity, and uncertainty, then compares raw-coordinate differencing with strong aligned memory and state-estimation systems. Close work already addresses multi-session alignment, long-term change, and evidence from missed observations. The contribution is a falsifiable protocol for **decision consistency under map correction**, with explicit abstention when its assumptions fail. No effect on robot behavior or safety is measured here.", "datePublished": "2026-10-31", "url": "https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/49-separating-map-corrections-from-object-motion-in-robot-scene-mem/", "isAccessibleForFree": true, "sameAs": "https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/manuscripts/49-separating-map-corrections-from-object-motion-in-robot-scene-mem/", "encoding": {"@type": "MediaObject", "contentUrl": "https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/49-separating-map-corrections-from-object-motion-in-robot-scene-mem/Separating_Map_Corrections_from_Object_Motion.pdf", "encodingFormat": "application/pdf"}}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell masthead">
+      <a class="brand" href="../../">Arnav Gupta Research Archive</a>
+      <nav aria-label="About the author"><a href="https://scholar.google.com/citations?user=83HiYb8AAAAJ&hl=en">Google Scholar profile</a></nav>
+    </div>
+  </header>
+  <main id="main" class="shell manuscript">
+    <article>
+      <h1>Separating Map Corrections from Object Motion in Robot Scene Memory</h1>
+      <p class="byline">Arnav Gupta</p>
+      <p class="status">Unreviewed manuscript <span aria-hidden="true">·</span> First posted <time datetime="2026-10-31">October 31, 2026</time></p>
+      <section aria-labelledby="abstract"><h2 id="abstract">Abstract</h2><p class="abstract">A remembered object can appear to move when a robot corrects its map frame, even though the object has not moved in the world. The opposite error is equally serious: a true relocation may be masked by a simultaneous map update. This article defines a decision-level test for distinguishing these cases. It treats a rigid map re-expression and a physical object move as separate interventions, combines them in a two-by-two constructed quartet, and specifies the outputs that should remain invariant or transform consistently. A change label should not flip under a pure coordinate re-expression; a target pose should transform with its frame; a registered physical move should change the event and the eligibility of an old target. The numerical quartet is exact arithmetic, not a robot experiment. The proposed evaluation records transform version, object association, observation opportunity, and uncertainty, then compares raw-coordinate differencing with strong aligned memory and state-estimation systems. Close work already addresses multi-session alignment, long-term change, and evidence from missed observations. The contribution is a falsifiable protocol for **decision consistency under map correction**, with explicit abstention when its assumptions fail. No effect on robot behavior or safety is measured here.</p></section>
+      <div class="actions"><a class="primary" href="Separating_Map_Corrections_from_Object_Motion.pdf">Read PDF</a><a href="https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/manuscripts/49-separating-map-corrections-from-object-motion-in-robot-scene-mem/">Original manuscript page</a></div>
+
+      <section aria-labelledby="cite"><h2 id="cite">Cite this manuscript</h2><p>Gupta, A. (2026). <cite>Separating Map Corrections from Object Motion in Robot Scene Memory</cite>. [Unreviewed manuscript]. <a href="https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/manuscripts/49-separating-map-corrections-from-object-motion-in-robot-scene-mem/">Original public copy</a>.</p></section>
+    </article>
+  </main>
+  <footer class="site-footer shell"><a href="https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/">Original research site</a><span>Archive opened December 5, 2026</span></footer>
+</body>
+</html>
