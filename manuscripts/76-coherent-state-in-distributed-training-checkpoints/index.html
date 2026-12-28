@@ -27,13 +27,13 @@
     <article>
       <h1>Coherent State in Distributed Training Checkpoints</h1>
       <p class="byline">Arnav Gupta</p>
-      <p class="status">Unreviewed manuscript <span aria-hidden="true">·</span> First posted <time datetime="2026-10-31">October 31, 2026</time></p>
+      <p class="status">Preprint <span aria-hidden="true">·</span> First posted <time datetime="2026-10-31">October 31, 2026</time></p>
       <section aria-labelledby="abstract"><h2 id="abstract">Abstract</h2><p class="abstract">A distributed training checkpoint can be complete at the file level yet impossible as a training state. Model shards may be copied after an update, an optimizer shard before it, and a data cursor after its batch was queued. Every file can carry a valid checksum. I define checkpoint coherence relative to a declared training transition and distinguish byte integrity, cross-component lineage, and behavioral continuation. A deterministic scalar example moves legally from `(theta,m,cursor)=(0,0,A)` to `(1,1,B)`; a torn save of `(1,0,A)` passes independent component-hash checks but its next toy update reaches theta 2 rather than the legal post-update state&#x27;s theta 0. A companion verifier injects ten faults, including stale shards, premature commit, and a relabelled torn vector, and shows which evidence rejects each. The proposed acceptance protocol stages one causal cut, commits a manifest only after durable component writes, and tests both restore rejection and continuation. These are constructed software checks, not results from an interrupted neural training run. The contribution is an explicit state-coherence question and a falsifiable review protocol for existing distributed checkpoint systems.</p></section>
-      <div class="actions"><a class="primary" href="Coherent_State_in_Distributed_Training_Checkpoints.pdf">Read PDF</a><a href="https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/manuscripts/76-coherent-state-in-distributed-training-checkpoints/">Original manuscript page</a></div>
+      <div class="actions"><a class="primary" href="Coherent_State_in_Distributed_Training_Checkpoints.pdf">Read PDF</a></div>
 
-      <section aria-labelledby="cite"><h2 id="cite">Cite this manuscript</h2><p>Gupta, A. (2026). <cite>Coherent State in Distributed Training Checkpoints</cite>. [Unreviewed manuscript]. <a href="https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/manuscripts/76-coherent-state-in-distributed-training-checkpoints/">Original public copy</a>.</p></section>
+      <section aria-labelledby="cite"><h2 id="cite">Cite this manuscript</h2><p>Gupta, A. (2026). <cite>Coherent State in Distributed Training Checkpoints</cite>. [Preprint]. <a href="https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/76-coherent-state-in-distributed-training-checkpoints/">https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/76-coherent-state-in-distributed-training-checkpoints/</a>.</p></section>
     </article>
   </main>
-  <footer class="site-footer shell"><a href="https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/">Original research site</a><span>Archive opened December 5, 2026</span></footer>
+  <footer class="site-footer shell"><a href="https://greenarnav.github.io/arnav-gupta-research-archive/">All preprints</a><span>Archive opened December 5, 2026</span></footer>
 </body>
 </html>

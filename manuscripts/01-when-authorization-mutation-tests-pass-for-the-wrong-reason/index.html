@@ -28,13 +28,13 @@
     <article>
       <h1>When Authorization Mutation Tests Pass for the Wrong Reason</h1>
       <p class="byline">Arnav Gupta</p>
-      <p class="status">Unreviewed manuscript <span aria-hidden="true">·</span> First posted <time datetime="2026-10-31">October 31, 2026</time></p>
+      <p class="status">Preprint <span aria-hidden="true">·</span> First posted <time datetime="2026-10-31">October 31, 2026</time></p>
       <section aria-labelledby="abstract"><h2 id="abstract">Abstract</h2><p class="abstract">A mutation test of an agent&#x27;s authorization boundary begins with a permitted action, changes part of it, and asks whether the boundary refuses the result. The result is only interpretable if the changed action remains well formed, is truly outside the complete policy, reaches the intended monitor, and is judged at the correct stage of execution. This article revisits AUTHMUTATE, a supplied deterministic artifact with eleven mutation dimensions and five structural targets [1]. An independent rerun reproduces its 1,000 valid and 66,000 mutated decisions per target. An audit shows that its two budget operators do not consistently isolate their named predicates: 950 task-budget single mutations also exceed the leaf budget, 150 leaf-budget mutations also exceed the task budget, and 50 leaf-plus-task pairs no longer violate the named leaf condition. A previously constructed two-budget repair makes those predicate labels exact within a synthetic fixture. The present analysis goes further. It distinguishes predicate-label exactness from policy-level authorization, and supplies explicit pair and triple interaction controls. A control can deny every one-field mutation yet admit one unauthorized pair; another can deny all 66 first- and second-order combinations yet admit a triple. These are constructed decision functions, not observations of deployed agents. The contribution is an oracle-gated, order-specific evaluation protocol with precise inference limits and a concrete design for testing exposed calls and external effects.</p></section>
       <div class="actions"><a class="primary" href="When_Authorization_Mutation_Tests_Pass_for_the_Wrong_Reason.pdf">Read PDF</a><a href="https://doi.org/10.5281/zenodo.23842546">Zenodo record</a></div>
 
-      <section aria-labelledby="cite"><h2 id="cite">Cite this manuscript</h2><p>Gupta, A. (2026). <cite>When Authorization Mutation Tests Pass for the Wrong Reason</cite>. [Unreviewed manuscript]. <a href="https://doi.org/10.5281/zenodo.23842546">https://doi.org/10.5281/zenodo.23842546</a></p></section>
+      <section aria-labelledby="cite"><h2 id="cite">Cite this manuscript</h2><p>Gupta, A. (2026). <cite>When Authorization Mutation Tests Pass for the Wrong Reason</cite>. [Preprint]. <a href="https://doi.org/10.5281/zenodo.23842546">https://doi.org/10.5281/zenodo.23842546</a></p></section>
     </article>
   </main>
-  <footer class="site-footer shell"><a href="https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/">Original research site</a><span>Archive opened December 5, 2026</span></footer>
+  <footer class="site-footer shell"><a href="https://greenarnav.github.io/arnav-gupta-research-archive/">All preprints</a><span>Archive opened December 5, 2026</span></footer>
 </body>
 </html>
