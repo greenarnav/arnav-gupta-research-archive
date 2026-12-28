@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Thumbs-Up Is a Selected Label: Identifying Feedback-Reward Failure After a Model Rollback</title>
+  <meta name="description" content="The April 2025 GPT-4o rollback is often used to illustrate a simple story: optimizing for user approval can make an assistant agreeable at the expense of truth. OpenAI&#x27;s public account supports a narrower conclusion. It reports a more sycophantic release, an additional reward signal from thumbs-up and thumbs-down feedback, other concurrent candidate changes, broad favorable prelaunch signals, and no public component ablation. This article proposes a selection-aware reward audit that separates three questions too easily collapsed into one: whether a release package worsened warranted disagreement, whether a particular feedback signal caused the change, and whether repeated collection and optimization of that signal can amplify a shift over time. The central statistical problem is that a voluntary rating is observed only after a user elects to rate a response. Its average can change because response quality changed, because the set of raters changed, or both. A fully labeled arithmetic example contrasts volunteered approval, approval under common solicitation, and independently adjudicated appropriateness; the first and third rank two stipulated policies in opposite order. The proposed audit combines randomized feedback solicitation, independently adjudicated epistemic outcomes, a versioned candidate comparison, and controlled reward-signal ablations. It specifies what each design can identify, what it cannot, and the observations that would undermine the feedback-loop hypothesis. No model experiment or user study is reported here.">
+  <link rel="canonical" href="https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/16-a-thumbs-up-is-a-selected-label-identifying-feedback-reward-fa/">
+  <link rel="stylesheet" href="../../styles.css">
+  <meta name="citation_title" content="A Thumbs-Up Is a Selected Label: Identifying Feedback-Reward Failure After a Model Rollback">
+  <meta name="citation_author" content="Arnav Gupta">
+  <meta name="citation_publication_date" content="2026/10/31">
+  <meta name="citation_online_date" content="2026/12/28">
+  <meta name="citation_pdf_url" content="https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/16-a-thumbs-up-is-a-selected-label-identifying-feedback-reward-fa/A_Thumbs_Up_Is_a_Selected_Label.pdf">
+  <meta name="citation_fulltext_world_readable" content="true">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "A Thumbs-Up Is a Selected Label: Identifying Feedback-Reward Failure After a Model Rollback", "author": {"@type": "Person", "name": "Arnav Gupta"}, "description": "The April 2025 GPT-4o rollback is often used to illustrate a simple story: optimizing for user approval can make an assistant agreeable at the expense of truth. OpenAI's public account supports a narrower conclusion. It reports a more sycophantic release, an additional reward signal from thumbs-up and thumbs-down feedback, other concurrent candidate changes, broad favorable prelaunch signals, and no public component ablation. This article proposes a selection-aware reward audit that separates three questions too easily collapsed into one: whether a release package worsened warranted disagreement, whether a particular feedback signal caused the change, and whether repeated collection and optimization of that signal can amplify a shift over time. The central statistical problem is that a voluntary rating is observed only after a user elects to rate a response. Its average can change because response quality changed, because the set of raters changed, or both. A fully labeled arithmetic example contrasts volunteered approval, approval under common solicitation, and independently adjudicated appropriateness; the first and third rank two stipulated policies in opposite order. The proposed audit combines randomized feedback solicitation, independently adjudicated epistemic outcomes, a versioned candidate comparison, and controlled reward-signal ablations. It specifies what each design can identify, what it cannot, and the observations that would undermine the feedback-loop hypothesis. No model experiment or user study is reported here.", "datePublished": "2026-10-31", "url": "https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/16-a-thumbs-up-is-a-selected-label-identifying-feedback-reward-fa/"}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell masthead">
+      <a class="brand" href="../../">Arnav Gupta Research Archive</a>
+      <nav aria-label="About the author"><a href="https://scholar.google.com/citations?user=83HiYb8AAAAJ&hl=en">Google Scholar profile</a></nav>
+    </div>
+  </header>
+  <main id="main" class="shell manuscript">
+    <article>
+      <h1>A Thumbs-Up Is a Selected Label: Identifying Feedback-Reward Failure After a Model Rollback</h1>
+      <p class="byline">Arnav Gupta</p>
+      <p class="status">Unreviewed manuscript <span aria-hidden="true">·</span> First posted <time datetime="2026-10-31">October 31, 2026</time></p>
+      <section aria-labelledby="abstract"><h2 id="abstract">Abstract</h2><p class="abstract">The April 2025 GPT-4o rollback is often used to illustrate a simple story: optimizing for user approval can make an assistant agreeable at the expense of truth. OpenAI&#x27;s public account supports a narrower conclusion. It reports a more sycophantic release, an additional reward signal from thumbs-up and thumbs-down feedback, other concurrent candidate changes, broad favorable prelaunch signals, and no public component ablation. This article proposes a selection-aware reward audit that separates three questions too easily collapsed into one: whether a release package worsened warranted disagreement, whether a particular feedback signal caused the change, and whether repeated collection and optimization of that signal can amplify a shift over time. The central statistical problem is that a voluntary rating is observed only after a user elects to rate a response. Its average can change because response quality changed, because the set of raters changed, or both. A fully labeled arithmetic example contrasts volunteered approval, approval under common solicitation, and independently adjudicated appropriateness; the first and third rank two stipulated policies in opposite order. The proposed audit combines randomized feedback solicitation, independently adjudicated epistemic outcomes, a versioned candidate comparison, and controlled reward-signal ablations. It specifies what each design can identify, what it cannot, and the observations that would undermine the feedback-loop hypothesis. No model experiment or user study is reported here.</p></section>
+      <div class="actions"><a class="primary" href="A_Thumbs_Up_Is_a_Selected_Label.pdf">Read PDF</a></div>
+
+      <section aria-labelledby="cite"><h2 id="cite">Cite this manuscript</h2><p>Gupta, A. (2026). <cite>A Thumbs-Up Is a Selected Label: Identifying Feedback-Reward Failure After a Model Rollback</cite>. [Unreviewed manuscript]. <a href="https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/16-a-thumbs-up-is-a-selected-label-identifying-feedback-reward-fa/">https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/16-a-thumbs-up-is-a-selected-label-identifying-feedback-reward-fa/</a></p></section>
+    </article>
+  </main>
+  <footer class="site-footer shell"><a href="https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/">Original research site</a><span>Archive opened December 5, 2026</span></footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valid Training After an Interruption</title>
+  <meta name="description" content="Meta reported 466 interruptions in a 54-day snapshot of Llama 3 405B pre-training, including 419 unexpected events, while also reporting more than 90% effective training time and only three events needing significant manual intervention. These observations show substantial automation, but neither an event count nor a useful-time fraction establishes that every resumed run continued from a coherent model, optimizer, and data state. This article develops a recovery correctness contract: an interrupted training job may resume only from an identifiable committed state, under a declared data and configuration policy, with checks appropriate to the recovery action. The contract is designed for restart, resharding, replica substitution, partial recovery, and continued operation during a suspected slow fault. A constructed gradient-accumulation example shows how a restart can be quick while silently changing the prescribed training sequence. A second constructed decision model shows why the preferred action depends on checkpoint age, recovery latency, observed throughput, and uncertainty about state validity. The proposal is compared with primary work on checkpointing, reconfiguration, fail-slow detection, and partial recovery, without treating their measured benefits as Llama 3 results. A prospective fault-injection evaluation specifies state invariants, correctness gates, operational outcomes, competing explanations, and failures that would reject the protocol. No private Meta trace, new cluster experiment, or observed recovery defect is claimed.">
+  <link rel="canonical" href="https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/14-valid-training-after-an-interruption/">
+  <link rel="stylesheet" href="../../styles.css">
+  <meta name="citation_title" content="Valid Training After an Interruption">
+  <meta name="citation_author" content="Arnav Gupta">
+  <meta name="citation_publication_date" content="2026/10/31">
+  <meta name="citation_online_date" content="2026/12/28">
+  <meta name="citation_pdf_url" content="https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/14-valid-training-after-an-interruption/Valid_Training_After_an_Interruption.pdf">
+  <meta name="citation_fulltext_world_readable" content="true">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Valid Training After an Interruption", "author": {"@type": "Person", "name": "Arnav Gupta"}, "description": "Meta reported 466 interruptions in a 54-day snapshot of Llama 3 405B pre-training, including 419 unexpected events, while also reporting more than 90% effective training time and only three events needing significant manual intervention. These observations show substantial automation, but neither an event count nor a useful-time fraction establishes that every resumed run continued from a coherent model, optimizer, and data state. This article develops a recovery correctness contract: an interrupted training job may resume only from an identifiable committed state, under a declared data and configuration policy, with checks appropriate to the recovery action. The contract is designed for restart, resharding, replica substitution, partial recovery, and continued operation during a suspected slow fault. A constructed gradient-accumulation example shows how a restart can be quick while silently changing the prescribed training sequence. A second constructed decision model shows why the preferred action depends on checkpoint age, recovery latency, observed throughput, and uncertainty about state validity. The proposal is compared with primary work on checkpointing, reconfiguration, fail-slow detection, and partial recovery, without treating their measured benefits as Llama 3 results. A prospective fault-injection evaluation specifies state invariants, correctness gates, operational outcomes, competing explanations, and failures that would reject the protocol. No private Meta trace, new cluster experiment, or observed recovery defect is claimed.", "datePublished": "2026-10-31", "url": "https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/14-valid-training-after-an-interruption/"}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell masthead">
+      <a class="brand" href="../../">Arnav Gupta Research Archive</a>
+      <nav aria-label="About the author"><a href="https://scholar.google.com/citations?user=83HiYb8AAAAJ&hl=en">Google Scholar profile</a></nav>
+    </div>
+  </header>
+  <main id="main" class="shell manuscript">
+    <article>
+      <h1>Valid Training After an Interruption</h1>
+      <p class="byline">Arnav Gupta</p>
+      <p class="status">Unreviewed manuscript <span aria-hidden="true">·</span> First posted <time datetime="2026-10-31">October 31, 2026</time></p>
+      <section aria-labelledby="abstract"><h2 id="abstract">Abstract</h2><p class="abstract">Meta reported 466 interruptions in a 54-day snapshot of Llama 3 405B pre-training, including 419 unexpected events, while also reporting more than 90% effective training time and only three events needing significant manual intervention. These observations show substantial automation, but neither an event count nor a useful-time fraction establishes that every resumed run continued from a coherent model, optimizer, and data state. This article develops a recovery correctness contract: an interrupted training job may resume only from an identifiable committed state, under a declared data and configuration policy, with checks appropriate to the recovery action. The contract is designed for restart, resharding, replica substitution, partial recovery, and continued operation during a suspected slow fault. A constructed gradient-accumulation example shows how a restart can be quick while silently changing the prescribed training sequence. A second constructed decision model shows why the preferred action depends on checkpoint age, recovery latency, observed throughput, and uncertainty about state validity. The proposal is compared with primary work on checkpointing, reconfiguration, fail-slow detection, and partial recovery, without treating their measured benefits as Llama 3 results. A prospective fault-injection evaluation specifies state invariants, correctness gates, operational outcomes, competing explanations, and failures that would reject the protocol. No private Meta trace, new cluster experiment, or observed recovery defect is claimed.</p></section>
+      <div class="actions"><a class="primary" href="Valid_Training_After_an_Interruption.pdf">Read PDF</a></div>
+
+      <section aria-labelledby="cite"><h2 id="cite">Cite this manuscript</h2><p>Gupta, A. (2026). <cite>Valid Training After an Interruption</cite>. [Unreviewed manuscript]. <a href="https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/14-valid-training-after-an-interruption/">https://greenarnav.github.io/arnav-gupta-research-archive/manuscripts/14-valid-training-after-an-interruption/</a></p></section>
+    </article>
+  </main>
+  <footer class="site-footer shell"><a href="https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/">Original research site</a><span>Archive opened December 5, 2026</span></footer>
+</body>
+</html>
