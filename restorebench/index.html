@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RestoreBench</title>
+  <meta name="description" content="Code and results testing whether deleted AI memories come back after a backup restore: 12,600 simulated restores, 9 fault conditions, 7 designs.">
+  <link rel="canonical" href="https://greenarnav.github.io/arnav-gupta-research-archive/restorebench/">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell masthead">
+      <a class="brand" href="../">Arnav Gupta Research Archive</a>
+      <nav aria-label="About the author"><a href="https://scholar.google.com/citations?user=83HiYb8AAAAJ&hl=en">Google Scholar profile</a></nav>
+    </div>
+  </header>
+  <main id="main" class="shell manuscript">
+    <article>
+      <h1>RestoreBench: does a deleted AI memory come back after a restore?</h1>
+      <p class="byline">Arnav Gupta</p>
+      <p class="status">Code and results, not peer reviewed · Posted <time datetime="2026-12-28">December 28, 2026</time></p>
+      <section aria-labelledby="what"><h2 id="what">What was tested</h2><p>12,600 simulated restores of an AI memory store on synthetic data: 9 conditions, 7 designs and 200 seeds. It runs the experiment proposed in <a href="../manuscripts/42-deletion-that-survives-a-restore/">Deletion That Survives a Restore</a>.</p></section>
+      <div class="actions"><a class="primary" href="https://github.com/greenarnav/arnav-gupta-research-archive/tree/main/restorebench">Code and data</a><a href="results.csv">Raw results (CSV)</a></div>
+      <section aria-labelledby="res"><h2 id="res">Share of restores where a deleted memory came back</h2><div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr><th scope="col" style="text-align:left;padding:.5rem;border-bottom:2px solid">Fault planted</th><th scope="col" style="text-align:left;padding:.5rem;border-bottom:2px solid">Plain restore</th><th scope="col" style="text-align:left;padding:.5rem;border-bottom:2px solid">External filter with log check</th><th scope="col" style="text-align:left;padding:.5rem;border-bottom:2px solid">Replay only</th><th scope="col" style="text-align:left;padding:.5rem;border-bottom:2px solid">Full restoration barrier</th></tr></thead><tbody><tr><th scope="row" style="text-align:left;font-weight:400;padding:.5rem;border-bottom:1px solid #ccc">No fault</th><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">0%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">0%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">0%</td></tr><tr><th scope="row" style="text-align:left;font-weight:400;padding:.5rem;border-bottom:1px solid #ccc">Deletion log is incomplete</th><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">0%, stays offline</td><td style="padding:.5rem;border-bottom:1px solid #ccc">0%, stays offline</td><td style="padding:.5rem;border-bottom:1px solid #ccc">0%, stays offline</td></tr><tr><th scope="row" style="text-align:left;font-weight:400;padding:.5rem;border-bottom:1px solid #ccc">Another deletion arrives mid-restore</th><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">0%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">0%</td></tr><tr><th scope="row" style="text-align:left;font-weight:400;padding:.5rem;border-bottom:1px solid #ccc">An old background job wakes up later</th><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">0%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">0%</td></tr><tr><th scope="row" style="text-align:left;font-weight:400;padding:.5rem;border-bottom:1px solid #ccc">Unrecorded copy, same words</th><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">0%</td></tr><tr><th scope="row" style="text-align:left;font-weight:400;padding:.5rem;border-bottom:1px solid #ccc">Unrecorded copy, reworded</th><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td></tr><tr><th scope="row" style="text-align:left;font-weight:400;padding:.5rem;border-bottom:1px solid #ccc">Copy outside the known read paths</th><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td><td style="padding:.5rem;border-bottom:1px solid #ccc">100%</td></tr></tbody></table></div><p>Four of the seven designs are shown; the rest are in the README. Each cell has 200 seeds per fault, so 0% has a 95% interval of 0 to 1.9%.</p></section>
+      <section aria-labelledby="find"><h2 id="find">Findings</h2><p>A plain restore always brought the deleted memory back. An external filter that also checks its log did nearly as well as the full barrier. The barrier additionally caught unrecorded word-for-word copies and kept all unrelated summary facts, where the filter kept about 86%. No design caught reworded copies or copies outside the known read paths.</p></section>
+      <section aria-labelledby="lim"><h2 id="lim">Limits</h2><p>Faults were planted, so these figures show which mechanism fails, not how often it happens in real products. Memories and paraphrases are synthetic strings, on one SQLite-based setup. Two alternatives from the paper, short backup retention and full-journal recovery, were not tested.</p></section>
+      <section aria-labelledby="ai"><h2 id="ai">AI assistance</h2><p>Claude (Anthropic) wrote the code, ran the experiment and drafted this page.</p></section>
+      <section aria-labelledby="cite"><h2 id="cite">Cite</h2><p>Gupta, A. (2026). <cite>RestoreBench: code and results</cite>. https://greenarnav.github.io/arnav-gupta-research-archive/restorebench/</p></section>
+    </article>
+  </main>
+  <footer class="site-footer shell"><a href="https://arnav-gupta-open-research-2026.greenarnav.chatgpt.site/">Original research site</a><span>Archive opened December 5, 2026</span></footer>
+</body>
+</html>
